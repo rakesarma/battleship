@@ -72,7 +72,7 @@ public class Player extends BaseModel{
             Ship shipHit = opponent.getFleet().getGrid().get(cell.getRow()).get(cell.getCol()).getShip();
             int hitsTakenByShip = shipHit.getHitsTaken();
             int updatedHistsTakenByShip = hitsTakenByShip + 1;
-            shipHit.setHitsTaken(++hitsTakenByShip);
+            shipHit.setHitsTaken(updatedHistsTakenByShip);
 
             if(hitsTakenByShip >= shipHit.getSize())
             {
